@@ -1,0 +1,42 @@
+Sample input (one response per line):
+1
+6
+2
+5
+3
+2 5 -1
+4
+9 2 5
+5
+5
+-2 0 3 4 8
+0
+
+Program output:
+
+1 Fibonacci | 2 Factorial | 3 List sum | 4 Binary search | 5 Data pipeline | 0 Exit
+Choice: How many terms? Fibonacci: [0, 1, 1, 2, 3, 5]
+Fibonacci completed. Total successful operations: 1
+
+1 Fibonacci | 2 Factorial | 3 List sum | 4 Binary search | 5 Data pipeline | 0 Exit
+Choice: Number: Factorial: 120
+Factorial completed. Total successful operations: 2
+
+1 Fibonacci | 2 Factorial | 3 List sum | 4 Binary search | 5 Data pipeline | 0 Exit
+Choice: Space-separated integers: Sum: 6
+List sum completed. Total successful operations: 3
+
+1 Fibonacci | 2 Factorial | 3 List sum | 4 Binary search | 5 Data pipeline | 0 Exit
+Choice: Space-separated integers: Target: Sorted list: [2, 5, 9]
+Found at index 1.
+Binary search completed. Total successful operations: 4
+
+1 Fibonacci | 2 Factorial | 3 List sum | 4 Binary search | 5 Data pipeline | 0 Exit
+Choice: Space-separated integers: After removing negatives: [0, 3, 4, 8]
+Even values: [0, 4, 8]
+Even values after 10% discount: [0.0, 3.6, 7.2]
+Squares of even values: [0, 16, 64]
+Data pipeline completed. Total successful operations: 5
+
+1 Fibonacci | 2 Factorial | 3 List sum | 4 Binary search | 5 Data pipeline | 0 Exit
+Choice: Total successful operations: 5

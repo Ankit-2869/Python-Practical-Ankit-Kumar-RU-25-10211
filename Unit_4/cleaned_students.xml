@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<report threshold="60">
+  <summary>
+    <mean>69.1</mean>
+    <min>39</min>
+    <max>92</max>
+    <count_by_branch>
+      <branch name="CSE">4</branch>
+      <branch name="ECE">3</branch>
+      <branch name="ME">3</branch>
+    </count_by_branch>
+  </summary>
+  <records>
+    <student>
+      <ID>S001</ID>
+      <Name>Asha</Name>
+      <Branch>CSE</Branch>
+      <Score>82</Score>
+      <Status>Pass</Status>
+    </student>
+    <student>
+      <ID>S003</ID>
+      <Name>Neha</Name>
+      <Branch>CSE</Branch>
+      <Score>92</Score>
+      <Status>Pass</Status>
+    </student>
+    <student>
+      <ID>S004</ID>
+      <Name>Aman</Name>
+      <Branch>ME</Branch>
+      <Score>73</Score>
+      <Status>Pass</Status>
+    </student>
+    <student>
+      <ID>S005</ID>
+      <Name>Isha</Name>
+      <Branch>ECE</Branch>
+      <Score>60</Score>
+      <Status>Pass</Status>
+    </student>
+    <student>
+      <ID>S006</ID>
+      <Name>Zoya</Name>
+      <Branch>CSE</Branch>
+      <Score>88</Score>
+      <Status>Pass</Status>
+    </student>
+    <student>
+      <ID>S008</ID>
+      <Name>Mira</Name>
+      <Branch>ECE</Branch>
+      <Score>78</Score>
+      <Status>Pass</Status>
+    </student>
+    <student>
+      <ID>S009</ID>
+      <Name>Kabir</Name>
+      <Branch>ME</Branch>
+      <Score>65</Score>
+      <Status>Pass</Status>
+    </student>
+  </records>
+</report>

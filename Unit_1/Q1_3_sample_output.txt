@@ -1,0 +1,17 @@
+Number of students:
+Student 1
+Student ID: Name: Enter four marks, separated by spaces:
+Student 2
+Student ID: Name: Enter four marks, separated by spaces:
+ID          Name                 Total        %   Grade
+E1          Asha                300.00    75.00       B
+E2          Ravi                200.00    50.00       D
+
+Class topper: Asha (75.00%)
+Lowest scorer: Ravi (50.00%)
+Subject 1 average: 62.50
+Subject 2 average: 62.50
+Subject 3 average: 62.50
+Subject 4 average: 62.50
+Passed each subject (at least 40): 1
+Ranked student names: ('Asha', 'Ravi')

@@ -1,0 +1,16 @@
+Order_ID,Date,Region,Category,Product,Units_Sold,Unit_Price,Total_Sales
+ORD-001,2026-12-01,North,Stationery,Notebook,1.0,50.0,50.0
+ORD-002,2026-12-02,South,Electronics,USB Cable,2.0,75.0,150.0
+ORD-003,2026-12-03,East,Stationery,Pen,3.0,100.0,300.0
+ORD-004,2026-12-04,North,Home,Water Bottle,4.0,125.0,500.0
+ORD-005,2026-12-05,East,Stationery,Notebook,5.0,50.0,250.0
+ORD-006,2026-12-06,East,Electronics,USB Cable,6.0,75.0,450.0
+ORD-007,2026-12-07,North,Stationery,Pen,7.0,100.0,700.0
+ORD-008,2026-12-08,South,Home,Water Bottle,4.0,125.0,500.0
+ORD-009,2026-12-09,East,Stationery,Notebook,2.0,50.0,100.0
+ORD-010,2026-12-10,North,Electronics,USB Cable,3.0,75.0,225.0
+ORD-011,2026-12-11,South,Stationery,Pen,4.0,75.0,300.0
+ORD-012,2026-12-12,East,Home,Water Bottle,5.0,125.0,625.0
+ORD-013,2026-12-13,North,Stationery,Notebook,6.0,50.0,300.0
+ORD-014,2026-12-14,South,Electronics,USB Cable,7.0,75.0,525.0
+ORD-015,2026-12-15,East,Stationery,Pen,1.0,100.0,100.0

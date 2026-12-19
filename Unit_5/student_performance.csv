@@ -1,0 +1,25 @@
+Student,Section,Python,Math,English,AIML,Statistics,Total,Percentage,Grade
+Student 01,Red,47,52,57,49,54,259,51.8,F
+Student 02,Red,60,65,57,62,67,311,62.2,D
+Student 03,Red,73,78,70,75,67,363,72.6,C
+Student 04,Red,86,78,83,88,80,415,83.0,B
+Student 05,Red,99,91,96,88,93,467,93.4,A
+Student 06,Red,49,54,59,51,56,269,53.8,F
+Student 07,Red,62,67,59,64,69,321,64.2,D
+Student 08,Red,75,67,72,77,69,360,72.0,C
+Student 09,Red,88,80,85,77,82,412,82.4,B
+Student 10,Red,88,93,98,90,95,464,92.8,A
+Student 11,Red,51,56,48,53,58,266,53.2,F
+Student 12,Red,64,69,61,66,58,318,63.6,D
+Student 13,Blue,77,69,74,79,71,370,74.0,C
+Student 14,Blue,77,82,87,79,84,409,81.8,B
+Student 15,Blue,90,95,87,92,97,461,92.2,A
+Student 16,Blue,53,58,50,55,47,263,52.6,F
+Student 17,Blue,66,58,63,68,60,315,63.0,D
+Student 18,Blue,79,71,76,68,73,367,73.4,C
+Student 19,Blue,79,84,89,81,86,419,83.8,B
+Student 20,Blue,92,97,89,94,99,471,94.2,A
+Student 21,Blue,55,47,52,57,49,260,52.0,F
+Student 22,Blue,68,60,65,57,62,312,62.4,D
+Student 23,Blue,68,73,78,70,75,364,72.8,C
+Student 24,Blue,81,86,78,83,88,416,83.2,B

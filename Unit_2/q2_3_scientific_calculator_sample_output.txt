@@ -1,0 +1,131 @@
+Sample input (one response per line):
+1
+2
+3
+4
+10
+0
+6
+-1
+7
+0
+5
+10
+1000
+8
+30
+h
+0
+
+Program output:
+
+Scientific Calculator
+1. Addition
+2. Subtraction
+3. Multiplication
+4. Division
+5. Power
+6. Square root
+7. Natural logarithm
+8. Sine (degrees)
+9. Cosine (degrees)
+10. Tangent (degrees)
+Choice (H for history, 0 to exit): Value 1: Value 2: Result: 5
+Audit: Addition successful; history contains 1 valid calculation(s).
+
+Scientific Calculator
+1. Addition
+2. Subtraction
+3. Multiplication
+4. Division
+5. Power
+6. Square root
+7. Natural logarithm
+8. Sine (degrees)
+9. Cosine (degrees)
+10. Tangent (degrees)
+Choice (H for history, 0 to exit): Value 1: Value 2: Division by zero is not allowed.
+Audit: Division failed; history contains 1 valid calculation(s).
+
+Scientific Calculator
+1. Addition
+2. Subtraction
+3. Multiplication
+4. Division
+5. Power
+6. Square root
+7. Natural logarithm
+8. Sine (degrees)
+9. Cosine (degrees)
+10. Tangent (degrees)
+Choice (H for history, 0 to exit): Value 1: Square root error: Square root requires a nonnegative number.
+Audit: Square root failed; history contains 1 valid calculation(s).
+
+Scientific Calculator
+1. Addition
+2. Subtraction
+3. Multiplication
+4. Division
+5. Power
+6. Square root
+7. Natural logarithm
+8. Sine (degrees)
+9. Cosine (degrees)
+10. Tangent (degrees)
+Choice (H for history, 0 to exit): Value 1: Input or domain error: math domain error
+Audit: Natural logarithm failed; history contains 1 valid calculation(s).
+
+Scientific Calculator
+1. Addition
+2. Subtraction
+3. Multiplication
+4. Division
+5. Power
+6. Square root
+7. Natural logarithm
+8. Sine (degrees)
+9. Cosine (degrees)
+10. Tangent (degrees)
+Choice (H for history, 0 to exit): Value 1: Value 2: Overflow error: math range error
+Audit: Power failed; history contains 1 valid calculation(s).
+
+Scientific Calculator
+1. Addition
+2. Subtraction
+3. Multiplication
+4. Division
+5. Power
+6. Square root
+7. Natural logarithm
+8. Sine (degrees)
+9. Cosine (degrees)
+10. Tangent (degrees)
+Choice (H for history, 0 to exit): Value 1: Result: 0.5
+Audit: Sine (degrees) successful; history contains 2 valid calculation(s).
+
+Scientific Calculator
+1. Addition
+2. Subtraction
+3. Multiplication
+4. Division
+5. Power
+6. Square root
+7. Natural logarithm
+8. Sine (degrees)
+9. Cosine (degrees)
+10. Tangent (degrees)
+Choice (H for history, 0 to exit): 1. Addition(2, 3) = 5
+2. Sine (degrees)(30) = 0.5
+
+Scientific Calculator
+1. Addition
+2. Subtraction
+3. Multiplication
+4. Division
+5. Power
+6. Square root
+7. Natural logarithm
+8. Sine (degrees)
+9. Cosine (degrees)
+10. Tangent (degrees)
+Choice (H for history, 0 to exit):

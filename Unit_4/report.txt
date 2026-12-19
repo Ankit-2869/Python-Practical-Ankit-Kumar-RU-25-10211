@@ -1,0 +1,17 @@
+SERVER LOG ANALYSIS
+-------------------
+Total lines: 20
+Total words (alphabetic): 86
+Total characters (including line breaks): 988
+
+Severity counts:
+INFO: 12
+WARNING: 4
+ERROR: 4
+
+Most frequent words:
+info: 12
+user: 8
+database: 6
+connection: 6
+started: 4

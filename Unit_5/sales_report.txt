@@ -1,0 +1,39 @@
+Raw rows: 17
+Clean rows: 15
+
+South region (loc):
+Order_ID  Total_Sales
+ ORD-002        150.0
+ ORD-008        500.0
+ ORD-011        300.0
+ ORD-014        525.0
+
+First three rows and four columns (iloc):
+Order_ID       Date Region    Category
+ ORD-001 2026-12-01  North  Stationery
+ ORD-002 2026-12-02  South Electronics
+ ORD-003 2026-12-03   East  Stationery
+
+Group totals, averages and counts:
+                       sum   mean  count
+Region Category
+East   Electronics   450.0  450.0      1
+       Home          625.0  625.0      1
+       Stationery    750.0  187.5      4
+North  Electronics   225.0  225.0      1
+       Home          500.0  500.0      1
+       Stationery   1050.0  350.0      3
+South  Electronics   675.0  337.5      2
+       Home          500.0  500.0      1
+       Stationery    300.0  300.0      1
+
+Descriptive statistics:
+       Units_Sold  Unit_Price  Total_Sales
+count        15.0   15.000000    15.000000
+mean          4.0   83.333333   338.333333
+std           2.0   27.817432   201.748311
+min           1.0   50.000000    50.000000
+25%           2.5   62.500000   187.500000
+50%           4.0   75.000000   300.000000
+75%           5.5  100.000000   500.000000
+max           7.0  125.000000   700.000000

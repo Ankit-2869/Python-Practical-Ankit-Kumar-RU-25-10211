@@ -1,0 +1,20 @@
+2026-12-20 09:00:00 INFO Server started successfully
+2026-12-20 09:01:00 INFO Database connection opened
+2026-12-20 09:02:00 WARNING Disk usage is high
+2026-12-20 09:03:00 INFO User session started
+2026-12-20 09:04:00 ERROR Database connection timed out
+2026-12-20 09:05:00 INFO Database connection restored
+2026-12-20 09:06:00 WARNING Cache usage is high
+2026-12-20 09:07:00 INFO User request completed
+2026-12-20 09:08:00 ERROR User request failed
+2026-12-20 09:09:00 INFO User session ended
+2026-12-20 09:10:00 INFO Server started successfully
+2026-12-20 09:11:00 INFO Database connection opened
+2026-12-20 09:12:00 WARNING Disk usage is high
+2026-12-20 09:13:00 INFO User session started
+2026-12-20 09:14:00 ERROR Database connection timed out
+2026-12-20 09:15:00 INFO Database connection restored
+2026-12-20 09:16:00 WARNING Cache usage is high
+2026-12-20 09:17:00 INFO User request completed
+2026-12-20 09:18:00 ERROR User request failed
+2026-12-20 09:19:00 INFO User session ended

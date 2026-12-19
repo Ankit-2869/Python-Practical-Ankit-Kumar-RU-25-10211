@@ -1,0 +1,106 @@
+
+1. Create account
+2. Deposit
+3. Withdraw
+4. Transfer
+5. Account statement
+6. Update interest rate
+7. Bank summary
+0. Exit
+Choose an option: Six-digit account number: Account holder name: Account created.
+
+1. Create account
+2. Deposit
+3. Withdraw
+4. Transfer
+5. Account statement
+6. Update interest rate
+7. Bank summary
+0. Exit
+Choose an option: Six-digit account number: Account holder name: Account created.
+
+1. Create account
+2. Deposit
+3. Withdraw
+4. Transfer
+5. Account statement
+6. Update interest rate
+7. Bank summary
+0. Exit
+Choose an option: Account number: Amount: Transaction recorded.
+
+1. Create account
+2. Deposit
+3. Withdraw
+4. Transfer
+5. Account statement
+6. Update interest rate
+7. Bank summary
+0. Exit
+Choose an option: From account: To account: Amount: Transfer complete.
+
+1. Create account
+2. Deposit
+3. Withdraw
+4. Transfer
+5. Account statement
+6. Update interest rate
+7. Bank summary
+0. Exit
+Choose an option: Account number: Amount: Error: Insufficient funds. Nothing was withdrawn.
+
+1. Create account
+2. Deposit
+3. Withdraw
+4. Transfer
+5. Account statement
+6. Update interest rate
+7. Bank summary
+0. Exit
+Choose an option: Account number: Account 123456 | Ankit | Balance: 325.00
+Transaction history:
+  Deposit: +500.00
+  Transfer to 234567: -175.00
+
+1. Create account
+2. Deposit
+3. Withdraw
+4. Transfer
+5. Account statement
+6. Update interest rate
+7. Bank summary
+0. Exit
+Choose an option: Account number: Account 234567 | Riya | Balance: 175.00
+Transaction history:
+  Transfer from 123456: +175.00
+
+1. Create account
+2. Deposit
+3. Withdraw
+4. Transfer
+5. Account statement
+6. Update interest rate
+7. Bank summary
+0. Exit
+Choose an option: Annual interest rate (%): Interest rate updated.
+
+1. Create account
+2. Deposit
+3. Withdraw
+4. Transfer
+5. Account statement
+6. Update interest rate
+7. Bank summary
+0. Exit
+Choose an option: Total accounts: 2
+Annual interest rate: 4.50%
+
+1. Create account
+2. Deposit
+3. Withdraw
+4. Transfer
+5. Account statement
+6. Update interest rate
+7. Bank summary
+0. Exit
+Choose an option:

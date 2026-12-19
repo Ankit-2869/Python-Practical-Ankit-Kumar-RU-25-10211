@@ -1,0 +1,17 @@
+Enter a paragraph: Enter a sample password (not your real password):
+Word count: 10
+Sentence count: 2
+Uppercase: 3
+Lowercase: 35
+Digits: 10
+Special Symbols: 4
+Spaces: 7
+Palindrome words: Madam, Anna
+Reversed words: madaM tem annA liamE ecila elpmaxe moc ro llac 0123456789
+Masked preview: Madam met Anna. Email a***@example.com or call ******3210!
+At least 10 characters: Pass
+Mixed case: Pass
+Contains a digit: Pass
+Contains a symbol: Pass
+No spaces: Pass
+Strength score: 5/5

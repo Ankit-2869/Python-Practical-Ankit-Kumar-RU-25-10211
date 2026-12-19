@@ -1,0 +1,42 @@
+
+1. Add full-time employee
+2. Add part-time employee
+3. Add intern
+4. Show monthly payroll
+0. Exit
+Choose an option: Employee ID: Employee name: Department: Base monthly salary: HRA amount: DA amount: Bonus amount: Employee added.
+
+1. Add full-time employee
+2. Add part-time employee
+3. Add intern
+4. Show monthly payroll
+0. Exit
+Choose an option: Employee ID: Employee name: Department: Hourly rate: Hours worked this month: Employee added.
+
+1. Add full-time employee
+2. Add part-time employee
+3. Add intern
+4. Show monthly payroll
+0. Exit
+Choose an option: Employee ID: Employee name: Department: Fixed monthly stipend: Attendance percentage (0 to 100): Employee added.
+
+1. Add full-time employee
+2. Add part-time employee
+3. Add intern
+4. Show monthly payroll
+0. Exit
+Choose an option:
+Monthly Payroll Report (INR)
+ID       Name               Department       Type                       Salary
+------------------------------------------------------------------------------
+E01      Amrita             CSE              FullTimeEmployee        51,000.00
+E02      Vivek              Admin            PartTimeEmployee        10,000.00
+E03      Meera              Lab              Intern                   6,000.00
+Total monthly expenditure: INR 67,000.00
+
+1. Add full-time employee
+2. Add part-time employee
+3. Add intern
+4. Show monthly payroll
+0. Exit
+Choose an option:
